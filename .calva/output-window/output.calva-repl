@@ -1,0 +1,208 @@
+; This is the Calva REPL Window.
+; It's just a file, really, with some special treatment from Calva.
+; Use it as a REPL input prompt if you like. (When the REPL is connected.)
+; TIPS: The keyboard shortcut `ctrl+alt+o r` shows and focuses this window
+; Please see https://calva.io/repl-window/ for more info.
+; Happy coding! ♥️
+
+; TIPS: As with any Clojure file when the REPL is connected:
+; - `alt+enter` evaluates the current top level form.
+; - `ctrl+enter` evaluates the current form.
+; Special for this file:
+; - `alt+up` and `alt+down` traverse up and down the REPL command history
+;    when the cursor is after the last contents at the prompt
+; 
+; See also the Calva Inspector: https://calva.io/inspector/
+
+PLEASE NOTE
+We will update the default location of this file.
+The new default location will be
+  "<projectRootPath>/.calva/repl.calva-repl"
+For now the legacy path is used by default.
+To give yourself a smooth transition, you can opt in
+to the change, by configuring this setting as false:
+  "calva.useLegacyReplWindowPath"
+and then add "**/.calva/repl.calva-repl" to your ".gitignore" file.
+
+
+This file is configured as the output destination for all REPL output.
+You can configure this with the setting:
+  "calva.outputDestinations"
+
+
+; Jacking in...
+; Connecting using "shadow-cljs" project type.
+; You can make Calva auto-select this.
+;   - See https://calva.io/connect-sequences/
+; 
+
+; Starting Jack-in: (cd /home/adrian/ttt; npx shadow-cljs -d cider/cider-nrepl:0.55.4 watch :app :portfolio)
+; Using host:port localhost:43105 ...
+; Hooking up nREPL sessions ...
+; Connected session: clj
+; Evaluating code from settings: 'calva.autoEvaluateCode.onConnect.clj'
+nil
+clj꞉shadow.user꞉> 
+; Creating cljs repl session...
+; Connecting cljs repl: shadow-cljs...
+; [:browser-repl] Configuring build.
+; [:browser-repl] Compiling ...
+; [:browser-repl] Build completed. (118 files, 0 compiled, 0 warnings, 0.92s)
+; Error while connecting cljs REPL: Error: User cancelled waiting for shadow-cljs runtimes.
+; Jack-in done.
+clj꞉shadow.user꞉> 
+; [:portfolio] Compiling ...
+; [:portfolio] Build completed. (206 files, 2 compiled, 0 warnings, 0.10s)
+; [:portfolio] Compiling ...
+; [:portfolio] Build completed. (206 files, 2 compiled, 0 warnings, 0.08s)
+; [:portfolio] Compiling ...
+; [:portfolio] Build completed. (206 files, 2 compiled, 0 warnings, 0.15s)
+; [:portfolio] Compiling ...
+; [:portfolio] Build completed. (206 files, 2 compiled, 0 warnings, 0.09s)
+; [:portfolio] Compiling ...
+; [:portfolio] Build completed. (206 files, 1 compiled, 0 warnings, 0.09s)
+; [:portfolio] Compiling ...
+; [:portfolio] Build completed. (206 files, 1 compiled, 0 warnings, 0.10s)
+; Syntax error compiling at (test/tic_tac_toe/game_test.clj:38:14).
+; No such var: game/tic
+clj꞉tic-tac-toe.game-test꞉> 
+; Syntax error compiling at (test/tic_tac_toe/game_test.clj:8:12).
+; No such var: game/create-game
+; 
+; Syntax error compiling at (test/tic_tac_toe/game_test.clj:14:14).
+; No such var: game/tic
+; 
+; Syntax error compiling at (test/tic_tac_toe/game_test.clj:22:14).
+; No such var: game/tic
+; 
+; Syntax error compiling at (test/tic_tac_toe/game_test.clj:31:14).
+; No such var: game/tic
+; 
+; Syntax error compiling at (test/tic_tac_toe/game_test.clj:38:14).
+; No such var: game/tic
+clj꞉tic-tac-toe.game-test꞉> 
+#'tic-tac-toe.game/tic
+clj꞉tic-tac-toe.game꞉> 
+true
+clj꞉tic-tac-toe.game-test꞉> 
+true
+clj꞉tic-tac-toe.game-test꞉> 
+true
+clj꞉tic-tac-toe.game-test꞉> 
+true
+clj꞉tic-tac-toe.game-test꞉> 
+{:next-player :x, :size 3}
+clj꞉tic-tac-toe.game-test꞉> 
+nil
+clj꞉tic-tac-toe.ui-test꞉> 
+; Syntax error compiling at (test/tic_tac_toe/ui_test.cljc:5:1).
+; Unable to resolve symbol: deftest in this context
+clj꞉tic-tac-toe.ui-test꞉> 
+; [:portfolio] Compiling ...
+; [:portfolio] Build completed. (206 files, 2 compiled, 0 warnings, 1.22s)
+; [:app] Compiling ...
+; [:app] Build completed. (132 files, 15 compiled, 0 warnings, 1.77s)
+; [:app] Compiling ...
+; [:app] Build completed. (132 files, 1 compiled, 0 warnings, 0.27s)
+; [:app] Compiling ...
+; [:app] Build completed. (132 files, 1 compiled, 0 warnings, 0.37s)
+true
+clj꞉tic-tac-toe.game-test꞉> 
+true
+clj꞉tic-tac-toe.game-test꞉> 
+{:size 3, :tics {[0 0] :x}, :next-player :o}
+clj꞉tic-tac-toe.game-test꞉> 
+{:next-player :o, :size 3, :tics {[0 0] :x}}
+clj꞉tic-tac-toe.game-test꞉> 
+; Execution error (ArityException) at tic-tac-toe.game-test/eval88819 (REPL:14).
+; Wrong number of args (2) passed to: tic-tac-toe.game/tic
+clj꞉tic-tac-toe.game-test꞉> 
+; [:app] Compiling ...
+; [:app] Build completed. (132 files, 2 compiled, 0 warnings, 0.20s)
+; Execution error (ArityException) at tic-tac-toe.game-test/eval88829 (REPL:54).
+; Wrong number of args (1) passed to: clojure.core/select-keys
+clj꞉tic-tac-toe.game-test꞉> 
+{}
+clj꞉tic-tac-toe.game-test꞉> 
+{:over? true, :victory {:player :x, :path [[0 0] [0 1] [0 2]]}}
+clj꞉tic-tac-toe.game-test꞉> 
+; Error printing return value (IllegalArgumentException) at clojure.lang.APersistentVector/null (APersistentVector.java:357).
+; Key must be integer
+clj꞉tic-tac-toe.game꞉> 
+[[0 1] [0 2] [0 3]]
+clj꞉tic-tac-toe.game꞉> 
+; Error printing return value (IllegalArgumentException) at clojure.lang.APersistentVector/null (APersistentVector.java:357).
+; Key must be integer
+clj꞉tic-tac-toe.game꞉> 
+; [:app] Compiling ...
+; [:app] Build completed. (132 files, 2 compiled, 0 warnings, 0.28s)
+; [:app] Compiling ...
+; [:app] Build completed. (132 files, 2 compiled, 0 warnings, 0.20s)
+; [:app] Compiling ...
+; [:app] Build completed. (132 files, 2 compiled, 0 warnings, 0.15s)
+; Syntax error compiling at (test/tic_tac_toe/game_test.clj:66:14).
+; No such namespace: ui
+clj꞉tic-tac-toe.game-test꞉> 
+; 
+; FAIL in () (NO_SOURCE_FILE:30)
+; Highlights winning path
+; expected: (= (-> (game/create-game {:size 3}) (game/tic 0 0) (game/tic 1 0) (game/tic 0 1) (game/tic 1 1) (game/tic 0 2) (ui/game->ui-data {:x "x", :o "o"}) :rows) [[{:content "x", :highlight? true} {:content "x", :highlight? true} {:content "x", :highlight? true}] [{:content "o", :dim? true} {:content "o", :dim? true} {:dim? true}] [{:dim? true} {:dim? true} {:dim? true}]])
+;   actual: (not (= (({:content "x"} {:content "x"} {:content "x"}) ({:content "o"} {:content "o"} {:clickable? true, :on-click [:tic 1 2]}) ({:clickable? true, :on-click [:tic 2 0]} {:clickable? true, :on-click [:tic 2 1]} {:clickable? true, :on-click [:tic 2 2]})) [[{:content "x", :highlight? true} {:content "x", :highlight? true} {:content "x", :highlight? true}] [{:content "o", :dim? true} {:content "o", :dim? true} {:dim? true}] [{:dim? true} {:dim? true} {:dim? true}]]))
+false
+clj꞉tic-tac-toe.ui-test꞉> 
+; [:app] Compiling ...
+; [:portfolio] Compiling ...
+; [:app] Build completed. (132 files, 2 compiled, 0 warnings, 0.28s)
+; [:portfolio] Build completed. (206 files, 2 compiled, 0 warnings, 0.49s)
+; [:app] Compiling ...
+; [:app] Build completed. (132 files, 2 compiled, 0 warnings, 0.28s)
+; [:app] Compiling ...
+; [:app] Build completed. (132 files, 2 compiled, 0 warnings, 0.21s)
+; [:app] Compiling ...
+; [:app] Build completed. (132 files, 2 compiled, 0 warnings, 0.18s)
+; [:app] Compiling ...
+; [:app] Build completed. (132 files, 2 compiled, 0 warnings, 0.17s)
+; [:app] Compiling ...
+; [:app] Build completed. (132 files, 2 compiled, 0 warnings, 0.20s)
+; [:app] Compiling ...
+; [:app] Build completed. (132 files, 2 compiled, 0 warnings, 0.16s)
+; [:app] Compiling ...
+; [:app] Build completed. (132 files, 2 compiled, 0 warnings, 0.15s)
+[2 2]
+clj꞉tic-tac-toe.game꞉> 
+[2 2]
+clj꞉tic-tac-toe.game꞉> 
+[[0 0] [1 1] [2 2]]
+clj꞉tic-tac-toe.game꞉> 
+[2 2]
+clj꞉tic-tac-toe.game꞉> 
+; Error printing return value (IllegalArgumentException) at clojure.lang.APersistentVector/null (APersistentVector.java:357).
+; Key must be integer
+clj꞉tic-tac-toe.game꞉> 
+; Syntax error compiling at (src/tic_tac_toe/game.cljc:43:1).
+; Unable to resolve symbol: get-winning-path in this context
+clj꞉tic-tac-toe.game꞉> 
+#'tic-tac-toe.game/get-winning-path
+clj꞉tic-tac-toe.game꞉> 
+[[0 0] [1 0] [2 0]]
+clj꞉tic-tac-toe.game꞉> 
+[[0 1] [1 1] [2 1]]
+clj꞉tic-tac-toe.game꞉> 
+nil
+clj꞉tic-tac-toe.game꞉> 
+nil
+clj꞉tic-tac-toe.game꞉> 
+nil
+clj꞉tic-tac-toe.game꞉> 
+; [:app] Compiling ...
+; [:app] Build completed. (132 files, 2 compiled, 0 warnings, 0.30s)
+nil
+clj꞉tic-tac-toe.game꞉> 
+#'tic-tac-toe.game/get-winning-path
+clj꞉tic-tac-toe.game꞉> 
+nil
+clj꞉tic-tac-toe.game꞉> 
+; [:app] Compiling ...
+; [:app] Build completed. (132 files, 2 compiled, 0 warnings, 0.59s)
+; [:app] Compiling ...
+; [:app] Build completed. (132 files, 2 compiled, 0 warnings, 0.48s)
